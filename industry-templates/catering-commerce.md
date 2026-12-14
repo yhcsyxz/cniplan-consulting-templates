@@ -14,4 +14,5 @@
 
 ## 相关
 - [章节骨架](../feasibility-study-report/outline-template.md)
+- [编制信息采集空表](../feasibility-study-report/intake-form.md)
 - 官网咨询：https://www.cniplan.com/services/kexing-detail.html
