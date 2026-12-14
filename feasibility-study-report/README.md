@@ -19,6 +19,11 @@
 - 财务测算假设是否合理，偿债与收益是否可持续
 - 技术方案与行业标准、规范是否对应
 
+## 配套清单
+- [章节骨架模板](./outline-template.md)
+- [编制材料与自查清单](./checklist.md)
+- [投资估算与财务评价清单](./financial-checklist.md)
+
 ## 官网服务
 - 可研报告编制：https://www.cniplan.com/services/kexing-detail.html
 - 可研问答专区：https://www.cniplan.com/keyan/qa/index.html
