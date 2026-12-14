@@ -27,5 +27,6 @@
 ## 配套资料
 - [章节骨架模板](./outline-template.md)
 - [申报材料与自查清单](./checklist.md)
+- [申报信息采集空表](./intake-form.md)
 - 常配套：[可研报告](../feasibility-study-report/outline-template.md) · [稳评](../stability-risk-assessment/README.md)
 - 官网服务：https://www.cniplan.com/services/fund-detail.html
