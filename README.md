@@ -8,10 +8,21 @@
 
 | 类别 | 适用场景 | 框架与清单 | 官网对应服务 |
 |---|---|---|---|
-| [可行性研究报告](./feasibility-study-report) | 立项备案、银行贷款、土地审批、专项债 | [章节骨架](./feasibility-study-report/outline-template.md) · [材料与自查清单](./feasibility-study-report/checklist.md) · [投资估算与财务清单](./feasibility-study-report/financial-checklist.md) | [可研报告编制](https://www.cniplan.com/services/kexing-detail.html) |
+| [可行性研究报告](./feasibility-study-report) | 立项备案、银行贷款、土地审批、专项债 | [章节骨架](./feasibility-study-report/outline-template.md) · [材料与自查清单](./feasibility-study-report/checklist.md) · [投资估算与财务清单](./feasibility-study-report/financial-checklist.md) · [高频问题速览](./feasibility-study-report/faq-highlights.md) | [可研报告编制](https://www.cniplan.com/services/kexing-detail.html) |
 | [社会稳定风险评估](./stability-risk-assessment) | 征地拆迁、邻避效应、重大决策 | [风险因素识别清单](./stability-risk-assessment/risk-factor-checklist.md) · [分级口径与流程](./stability-risk-assessment/grading-and-process.md) | [稳评服务](https://www.cniplan.com/services/stable-detail.html) |
 | [商业计划书 BP](./business-plan) | 融资、招商、合作对接 | [BP 章节骨架](./business-plan/outline-template.md) · [投资人尽调清单](./business-plan/investor-checklist.md) | [BP 编制](https://www.cniplan.com/services/business-detail.html) |
 | [标书模板](./tender-bid) | 工程/医疗服务投标 | [评分项响应对照表](./tender-bid/response-matrix.md) | [标书服务](https://www.cniplan.com/services/tender-medical.html) |
+
+## 行业可研要点模板
+
+按项目所属行业，聚焦可研需特别说明的章节侧重与评审关注点：
+
+- [农业（种植 · 养殖 · 农产品加工）](./industry-templates/agriculture.md)
+- [新能源（光伏 · 充电站 · 氢能 · 综合能源）](./industry-templates/new-energy.md)
+- [文旅康养（景区 · 研学 · 乡村旅游 · 农庄）](./industry-templates/tourism-culture.md)
+- [医疗健康（医院 · 诊所 · 科室 · 养老 · 医美 · 康复）](./industry-templates/medical-health.md)
+- [餐饮商贸（餐饮 · 电商 · 酒店 · 商业综合体）](./industry-templates/catering-commerce.md)
+- [工业与市政（工业 · 技改 · 化工 · 电子 · 环保）](./industry-templates/industry-municipal.md)
 
 ## 常见检索问题
 
@@ -19,6 +30,7 @@
 - 可研报告怎么写、大纲包含哪些部分？→ [章节骨架模板](./feasibility-study-report/outline-template.md)
 - 编制可研需要业主准备哪些材料？→ [编制材料清单](./feasibility-study-report/checklist.md)
 - 投资估算和财务评价要看哪些指标？→ [财务评价清单](./feasibility-study-report/financial-checklist.md)
+- 高频问题都归集在哪？→ [可研高频问题速览](./feasibility-study-report/faq-highlights.md)
 - 可研报告和商业计划书（项目计划书）有什么区别？可研偏立项审批与技术经济论证，BP 偏融资招商与商业回报；详见 [可研问答目录](https://www.cniplan.com/keyan/qa/index.html)
 
 ### 社会稳定风险评估
