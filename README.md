@@ -1,6 +1,6 @@
 # 工程咨询报告框架与模板资料合集
 
-面向项目立项、融资、申报、交易场景的报告框架、章节要点与公开标准汇编，覆盖**可行性研究报告、社会稳定风险评估、商业计划书（BP）、资金申请报告、标书、项目建议书、并购可研与尽调**七大类。
+面向项目立项、融资、申报、交易、评价场景的报告框架、章节要点与公开标准汇编，覆盖**可行性研究报告、稳评、BP、资金申请、标书、项目建议书、并购可研与尽调、风险评估、项目后评价**九大类。
 
 > 本仓库收录方法论、目录框架与公开清单；定制报告、收费报价与完整案例样本请访问官网咨询：[www.cniplan.com](https://www.cniplan.com)
 
@@ -8,13 +8,15 @@
 
 | 类别 | 适用场景 | 框架与清单 | 官网对应服务 |
 |---|---|---|---|
-| [可行性研究报告](./feasibility-study-report) | 立项备案、银行贷款、土地审批、专项债 | [章节骨架](./feasibility-study-report/outline-template.md) · [材料与自查清单](./feasibility-study-report/checklist.md) · [投资估算与财务清单](./feasibility-study-report/financial-checklist.md) · [退回自查清单](./feasibility-study-report/review-rejection-checklist.md) · [高频问题速览](./feasibility-study-report/faq-highlights.md) | [可研报告编制](https://www.cniplan.com/services/kexing-detail.html) |
-| [社会稳定风险评估](./stability-risk-assessment) | 征地拆迁、邻避效应、重大决策 | [风险因素识别清单](./stability-risk-assessment/risk-factor-checklist.md) · [分级口径与流程](./stability-risk-assessment/grading-and-process.md) · [场景细分要点](./stability-risk-assessment/scenarios.md) | [稳评服务](https://www.cniplan.com/services/stable-detail.html) |
-| [商业计划书 BP](./business-plan) | 融资、招商、合作对接 | [BP 章节骨架](./business-plan/outline-template.md) · [投资人尽调清单](./business-plan/investor-checklist.md) · [场景细分要点](./business-plan/scenarios.md) | [BP 编制](https://www.cniplan.com/services/business-detail.html) |
-| [资金申请报告](./fund-application) | 中央预算内、专项债、特别国债、专项补助 | [章节骨架](./fund-application/outline-template.md) · [申报自查清单](./fund-application/checklist.md) | [资金申请编制](https://www.cniplan.com/services/fund-detail.html) |
-| [标书模板](./tender-bid) | 工程/医疗服务投标 | [评分项响应对照表](./tender-bid/response-matrix.md) · [场景细分要点](./tender-bid/scenarios.md) | [标书服务](https://www.cniplan.com/services/tender-medical.html) |
-| [项目建议书](./project-proposal) | 立项第一步、方向论证、前期决策 | [章节骨架](./project-proposal/outline-template.md) · [报审自查清单](./project-proposal/checklist.md) | [项目建议书](https://www.cniplan.com/services/project-proposal.html) |
+| [可行性研究报告](./feasibility-study-report) | 立项备案、银行贷款、土地审批、专项债 | [章节骨架](./feasibility-study-report/outline-template.md) · [材料与自查清单](./feasibility-study-report/checklist.md) · [财务清单](./feasibility-study-report/financial-checklist.md) · [退回自查](./feasibility-study-report/review-rejection-checklist.md) · [高频速览](./feasibility-study-report/faq-highlights.md) | [可研编制](https://www.cniplan.com/services/kexing-detail.html) |
+| [社会稳定风险评估](./stability-risk-assessment) | 征地拆迁、邻避效应、重大决策 | [风险识别清单](./stability-risk-assessment/risk-factor-checklist.md) · [分级流程](./stability-risk-assessment/grading-and-process.md) · [场景要点](./stability-risk-assessment/scenarios.md) | [稳评服务](https://www.cniplan.com/services/stable-detail.html) |
+| [商业计划书 BP](./business-plan) | 融资、招商、合作对接 | [BP 骨架](./business-plan/outline-template.md) · [尽调清单](./business-plan/investor-checklist.md) · [场景要点](./business-plan/scenarios.md) | [BP 编制](https://www.cniplan.com/services/business-detail.html) |
+| [资金申请报告](./fund-application) | 中央预算内、专项债、特别国债、专项补助 | [章节骨架](./fund-application/outline-template.md) · [申报自查](./fund-application/checklist.md) | [资金申请](https://www.cniplan.com/services/fund-detail.html) |
+| [标书模板](./tender-bid) | 工程/医疗服务投标 | [响应对照表](./tender-bid/response-matrix.md) · [场景要点](./tender-bid/scenarios.md) | [标书服务](https://www.cniplan.com/services/tender-medical.html) |
+| [项目建议书](./project-proposal) | 立项第一步、方向论证、前期决策 | [章节骨架](./project-proposal/outline-template.md) · [报审自查](./project-proposal/checklist.md) | [项目建议书](https://www.cniplan.com/services/project-proposal.html) |
 | [并购可研与尽调](./merger-dd) | 收购论证、投决会、国资备案、交易方案 | [章节骨架](./merger-dd/outline-template.md) · [四线尽调清单](./merger-dd/due-diligence-checklist.md) | [并购可研](https://www.cniplan.com/services/binggou-detail.html) |
+| [风险评估报告](./risk-assessment) | 投资决策、并购、工程、内控专题 | [章节骨架](./risk-assessment/outline-template.md) · [风险识别与应对清单](./risk-assessment/risk-checklist.md) | [风险评估](https://www.cniplan.com/services/risk-assessment.html) |
+| [项目后评价](./post-evaluation) | 政府/国企/PPP/贷款/专项/技改回看 | [章节骨架](./post-evaluation/outline-template.md) · [评价维度清单](./post-evaluation/checklist.md) | [后评价](https://www.cniplan.com/houpingjia/index.html) |
 
 ## 行业可研要点模板
 
@@ -32,10 +34,8 @@
 ### 可行性研究报告
 - 可研报告怎么写、大纲包含哪些部分？→ [章节骨架模板](./feasibility-study-report/outline-template.md)
 - 编制可研需要业主准备哪些材料？→ [编制材料清单](./feasibility-study-report/checklist.md)
-- 投资估算和财务评价要看哪些指标？→ [财务评价清单](./feasibility-study-report/financial-checklist.md)
 - 评审常被退回哪些问题？→ [退回自查清单](./feasibility-study-report/review-rejection-checklist.md)
 - 高频问题都归集在哪？→ [可研高频问题速览](./feasibility-study-report/faq-highlights.md)
-- 可研报告和商业计划书（项目计划书）有什么区别？可研偏立项审批与技术经济论证，BP 偏融资招商与商业回报；详见 [可研问答目录](https://www.cniplan.com/keyan/qa/index.html)
 
 ### 项目建议书
 - 立项第一步先做什么、建议书和可研什么关系？→ [章节骨架](./project-proposal/outline-template.md)
@@ -55,11 +55,14 @@
 
 ### 标书
 - 投标文件怎么组织、如何逐条对照评分项？→ [评分项响应对照表](./tender-bid/response-matrix.md)
-- 工程咨询/医疗/采购/外包标书各注意什么？→ [场景细分要点](./tender-bid/scenarios.md)
 
 ### 并购与尽调
 - 并购可研包含哪些章节、和新建可研有何不同？→ [章节骨架](./merger-dd/outline-template.md)
 - 财务/法律/业务/税务各查什么？→ [四线尽调清单](./merger-dd/due-diligence-checklist.md)
+
+### 风险评估与后评价
+- 独立风险评估报告包含哪些章节、六类风险怎么查？→ [风险识别与应对清单](./risk-assessment/risk-checklist.md)
+- 项目完成后的后评价看哪些维度、和可研有何区别？→ [评价维度清单](./post-evaluation/checklist.md)
 
 ## 适用行业
 新能源、市政工程、科技金融、现代农业、餐饮连锁、医疗健康、文化旅游、智能制造、环保、物流、房地产、教育培训、建材家居、化工新材料、商贸市场、电子信息等。
