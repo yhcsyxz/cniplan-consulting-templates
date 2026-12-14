@@ -8,7 +8,7 @@
 
 | 类别 | 适用场景 | 框架与清单 | 官网对应服务 |
 |---|---|---|---|
-| [可行性研究报告](./feasibility-study-report) | 立项备案、银行贷款、土地审批、专项债 | [章节骨架](./feasibility-study-report/outline-template.md) · [材料自查](./feasibility-study-report/checklist.md) · [财务清单](./feasibility-study-report/financial-checklist.md) · [退回自查](./feasibility-study-report/review-rejection-checklist.md) · [高频速览](./feasibility-study-report/faq-highlights.md) | [可研编制](https://www.cniplan.com/services/kexing-detail.html) |
+| [可行性研究报告](./feasibility-study-report) | 立项备案、银行贷款、土地审批、专项债 | [章节骨架](./feasibility-study-report/outline-template.md) · [材料自查](./feasibility-study-report/checklist.md) · [财务清单](./feasibility-study-report/financial-checklist.md) · [采集空表](./feasibility-study-report/intake-form.md) · [退回自查](./feasibility-study-report/review-rejection-checklist.md) · [高频速览](./feasibility-study-report/faq-highlights.md) | [可研编制](https://www.cniplan.com/services/kexing-detail.html) |
 | [社会稳定风险评估](./stability-risk-assessment) | 征地拆迁、邻避效应、重大决策 | [风险识别清单](./stability-risk-assessment/risk-factor-checklist.md) · [分级流程](./stability-risk-assessment/grading-and-process.md) · [场景要点](./stability-risk-assessment/scenarios.md) | [稳评服务](https://www.cniplan.com/services/stable-detail.html) |
 | [商业计划书 BP](./business-plan) | 融资、招商、合作对接 | [BP 骨架](./business-plan/outline-template.md) · [尽调清单](./business-plan/investor-checklist.md) · [场景要点](./business-plan/scenarios.md) | [BP 编制](https://www.cniplan.com/services/business-detail.html) |
 | [资金申请报告](./fund-application) | 中央预算内、专项债、特别国债、专项补助 | [章节骨架](./fund-application/outline-template.md) · [申报自查](./fund-application/checklist.md) | [资金申请](https://www.cniplan.com/services/fund-detail.html) |
@@ -35,6 +35,7 @@
 ### 可行性研究报告
 - 可研报告怎么写、大纲包含哪些部分？→ [章节骨架模板](./feasibility-study-report/outline-template.md)
 - 编制可研需要业主准备哪些材料？→ [编制材料清单](./feasibility-study-report/checklist.md)
+- 编制前业主需要填报哪些基础信息？→ [编制信息采集空表](./feasibility-study-report/intake-form.md)
 - 评审常被退回哪些问题？→ [退回自查清单](./feasibility-study-report/review-rejection-checklist.md)
 - 高频问题都归集在哪？→ [可研高频问题速览](./feasibility-study-report/faq-highlights.md)
 
