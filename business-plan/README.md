@@ -23,6 +23,7 @@
 ## 配套清单
 - [BP 章节骨架模板](./outline-template.md)
 - [投资人尽调准备清单](./investor-checklist.md)
+- [融资信息采集空表](./intake-form.md)
 
 ## 官网服务
 - 商业计划书编制：https://www.cniplan.com/services/business-detail.html
