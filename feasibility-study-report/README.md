@@ -23,6 +23,7 @@
 - [章节骨架模板](./outline-template.md)
 - [编制材料与自查清单](./checklist.md)
 - [投资估算与财务评价清单](./financial-checklist.md)
+- [编制信息采集空表](./intake-form.md)
 
 ## 官网服务
 - 可研报告编制：https://www.cniplan.com/services/kexing-detail.html
