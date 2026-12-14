@@ -13,6 +13,12 @@
 | [商业计划书 BP](./business-plan) | 融资、招商、合作对接 | 商业模式、市场与竞争、财务预测、退出机制 | [商业计划书编制](https://www.cniplan.com/services/business-detail.html) |
 | [标书模板](./tender-bid) | 工程/医疗服务投标 | 投标结构、技术响应、商务要点 | [标书服务](https://www.cniplan.com/services/tender-medical.html) |
 
+## 常见检索问题
+- 可行性研究报告怎么写、需要哪些材料、审批流程是什么？→ [官网可研问答目录](https://www.cniplan.com/keyan/qa/index.html)
+- 社会稳定风险评估怎么分级、征地拆迁或邻避项目要做哪些准备？→ [稳评服务](https://www.cniplan.com/services/stable-detail.html)
+- 商业计划书 BP 包含哪些内容、融资或招商如何准备？→ [BP 编制](https://www.cniplan.com/services/business-detail.html)
+- 工程、医疗标书怎么组织、技术与商务如何逐条响应？→ [标书服务](https://www.cniplan.com/services/tender-medical.html)
+
 ## 适用行业
 新能源、市政工程、科技金融、现代农业、餐饮连锁、医疗健康、文化旅游、智能制造、环保、物流、房地产、教育培训、建材家居、化工新材料、商贸市场、电子信息等。
 
