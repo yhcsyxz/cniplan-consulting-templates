@@ -15,5 +15,8 @@
 - 资质、业绩、人员证明在有效期内且可核验
 - 报价口径与商务条款一致
 
+## 配套模板
+- [招标评分项响应对照表（空模板）](./response-matrix.md)
+
 ## 官网服务
 - 标书服务：https://www.cniplan.com/services/tender-medical.html
