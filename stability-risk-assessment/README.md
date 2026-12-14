@@ -17,5 +17,9 @@
 - 信息公开与公众参与不足
 - 利益分配与历史遗留问题
 
+## 配套清单
+- [风险因素识别清单](./risk-factor-checklist.md)
+- [风险分级口径与评估流程](./grading-and-process.md)
+
 ## 官网服务
 - 稳评服务：https://www.cniplan.com/services/stable-detail.html
